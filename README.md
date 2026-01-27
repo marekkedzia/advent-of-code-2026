@@ -1,22 +1,22 @@
 # Advent of Code 2025
 
-Moje rozwiązania zagadek Advent of Code 2025.
+My solutions for Advent of Code 2025 puzzles.
 
-## Uwaga
+## Disclaimer
 
-Kod w tym repozytorium **nie jest wzorcowy** - został napisany na szybko z myślą o rozwiązaniu zagadek, nie o jakości czy czytelności. Służył jedynie do uzyskania poprawnych odpowiedzi.
+The code in this repository **is not meant to be exemplary** - it was written quickly with the sole purpose of solving the puzzles, not for quality or readability. It was only meant to get the correct answers.
 
-## Uruchomienie
+## Running
 
 ```bash
 npm install
-npm run day1  # lub day2, day3, itd.
+npm run day1  # or day2, day3, etc.
 ```
 
-## Struktura
+## Structure
 
-Każdy dzień ma osobny folder (`day1/`, `day2/`, itd.) zawierający:
-- `index.ts` - główny plik z rozwiązaniem
-- `csv.reader.ts` - helper do wczytywania danych (w większości dni)
+Each day has its own folder (`day1/`, `day2/`, etc.) containing:
+- `index.ts` - main solution file
+- `csv.reader.ts` - helper for reading input data (in most days)
 
-Pliki z danymi wejściowymi (`input.csv`) nie są dołączone do repozytorium.
+Input files (`input.csv`) are not included in the repository.
