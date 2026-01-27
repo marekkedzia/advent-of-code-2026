@@ -1,0 +1,24 @@
+{
+  "type": "module",
+  "scripts": {
+    "day1": "tsx day1/index.ts",
+    "day2": "tsx day2/index.ts",
+    "day3": "tsx day3/index.ts",
+    "day4": "tsx day4/index.ts",
+    "day5": "tsx day5/index.ts",
+    "day6": "tsx day6/index.ts",
+    "day7": "tsx day7/index.ts",
+    "day8": "tsx day8/index.ts",
+    "day9": "tsx day9/index.ts",
+    "day10": "tsx day10/index.ts",
+    "day11": "tsx day11/index.ts",
+    "day12": "tsx day12/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "tsx": "^4.21.0"
+  },
+  "dependencies": {
+    "ts-node": "^10.9.2"
+  }
+}
