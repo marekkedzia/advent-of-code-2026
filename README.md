@@ -1,6 +1,6 @@
 # Advent of Code 2025
 
-My solutions for Advent of Code 2025 puzzles.
+My solutions for Advent of Code 2026 puzzles.
 
 ## Disclaimer
 
@@ -20,3 +20,5 @@ Each day has its own folder (`day1/`, `day2/`, etc.) containing:
 - `csv.reader.ts` - helper for reading input data (in most days)
 
 Input files (`input.csv`) are not included in the repository.
+
+It's 2026 and I still know how to code manually ;-)
