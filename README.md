@@ -16,6 +16,7 @@ npm run day1  # or day2, day3, etc.
 ## Structure
 
 Each day has its own folder (`day1/`, `day2/`, etc.) containing:
+
 - `index.ts` - main solution file
 - `csv.reader.ts` - helper for reading input data (in most days)
 
